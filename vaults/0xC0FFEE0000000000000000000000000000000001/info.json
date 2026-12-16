@@ -1,0 +1,13 @@
+{
+    "description": "Cap metadata sync check vault",
+    "links": [
+        {
+            "name": "Website",
+            "type": "website",
+            "url": "https://cap.app"
+        }
+    ],
+    "name": "Cap metadata sync check",
+    "tags": ["cap", "symbiotic"],
+    "vaultType": "eth-restaking"
+}
